@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Outer Water Shadow / Rim -->
+    <item>
+        <shape android:shape="rectangle">
+            <corners android:radius="24dp" />
+            <solid android:color="#40005B8F" />
+        </shape>
+    </item>
+    <!-- Translucent Aqua Gel Body -->
+    <item
+        android:bottom="2dp"
+        android:left="1dp"
+        android:right="1dp"
+        android:top="1dp">
+        <shape android:shape="rectangle">
+            <corners android:radius="23dp" />
+            <gradient
+                android:angle="270"
+                android:startColor="#D9E8F9FF"
+                android:centerColor="#9942C2FF"
+                android:endColor="#CC0077B6"
+                android:type="linear" />
+            <stroke
+                android:width="1.5dp"
+                android:color="#D9FFFFFF" />
+        </shape>
+    </item>
+    <!-- Classic Vista/Aero Top Half Specular Shine -->
+    <item
+        android:bottom="22dp"
+        android:left="3dp"
+        android:right="3dp"
+        android:top="2dp">
+        <shape android:shape="rectangle">
+            <corners
+                android:topLeftRadius="21dp"
+                android:topRightRadius="21dp"
+                android:bottomLeftRadius="8dp"
+                android:bottomRightRadius="8dp" />
+            <gradient
+                android:angle="270"
+                android:startColor="#CCFFFFFF"
+                android:endColor="#1AFFFFFF"
+                android:type="linear" />
+        </shape>
+    </item>
+</layer-list>
