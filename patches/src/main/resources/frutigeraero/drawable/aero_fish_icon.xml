@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <!-- Tropical Orange Clownfish Body -->
+    <path
+        android:fillColor="#FFFF7A29"
+        android:pathData="M4,12C4,8.5 7.5,6 12,6C15.5,6 18.2,7.6 19.6,10L23,7V17L19.6,14C18.2,16.4 15.5,18 12,18C7.5,18 4,15.5 4,12Z" />
+    <!-- Glossy White Stripe -->
+    <path
+        android:fillColor="#E6FFFFFF"
+        android:pathData="M11,6.1C12.2,6 13.3,6.1 14.3,6.4L13.5,17.6C12.5,17.9 11.4,18 10.3,17.9L11,6.1Z" />
+    <!-- Top Specular Highlight -->
+    <path
+        android:fillColor="#99FFFFFF"
+        android:pathData="M6.5,9.5C8,7.8 10.2,7 12.5,7C14,7 15.5,7.4 16.5,8.1C14.8,7.8 10.5,8.2 7.5,10.5Z" />
+    <!-- Eye -->
+    <path
+        android:fillColor="#FF062133"
+        android:pathData="M7.5,11.2m-1.1,0a1.1,1.1 0,1 1,2.2 0a1.1,1.1 0,1 1,-2.2 0" />
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M7.2,10.8m-0.4,0a0.4,0.4 0,1 1,0.8 0a0.4,0.4 0,1 1,-0.8 0" />
+    <!-- Rising Water Bubbles -->
+    <path
+        android:fillColor="#B3E0F7FF"
+        android:pathData="M3,6.5m-1.2,0a1.2,1.2 0,1 1,2.4 0a1.2,1.2 0,1 1,-2.4 0" />
+    <path
+        android:fillColor="#CCE0F7FF"
+        android:pathData="M2,3.5m-0.8,0a0.8,0.8 0,1 1,1.6 0a0.8,0.8 0,1 1,-1.6 0" />
+</vector>
