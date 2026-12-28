@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Base Sky to Meadow Nature Gradient -->
+    <item>
+        <shape android:shape="rectangle">
+            <gradient
+                android:angle="270"
+                android:startColor="#FF1FA2FF"
+                android:centerColor="#FF8AE3FF"
+                android:endColor="#FF4AC959"
+                android:type="linear" />
+        </shape>
+    </item>
+    <!-- Sunburst / Lens Flare Glow (Top Right) -->
+    <item>
+        <shape android:shape="rectangle">
+            <gradient
+                android:centerX="0.82"
+                android:centerY="0.12"
+                android:gradientRadius="420dp"
+                android:startColor="#B3FFFFFF"
+                android:centerColor="#4DFFF9C4"
+                android:endColor="#00FFFFFF"
+                android:type="radial" />
+        </shape>
+    </item>
+    <!-- Subtle Water Caustic Overlay -->
+    <item>
+        <shape android:shape="rectangle">
+            <gradient
+                android:centerX="0.2"
+                android:centerY="0.85"
+                android:gradientRadius="360dp"
+                android:startColor="#4000E5FF"
+                android:endColor="#0000E5FF"
+                android:type="radial" />
+        </shape>
+    </item>
+</layer-list>
